@@ -33,3 +33,5 @@ for (let i=0;i<numbers.length;i++)
    allNumbers += number + " ";
 }
 console.log(allNumbers);
+
+console.log("Hi")
